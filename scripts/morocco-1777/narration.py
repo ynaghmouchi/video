@@ -9,7 +9,8 @@ N = [
         "Une nouvelle nation apparaît, mais elle doit encore trouver sa place dans le monde.", 0.35, 1.2),
  ("3a", "De l'autre côté de l'Atlantique, le sultan Mohammed Trois développe une politique d'ouverture commerciale et diplomatique.",
         "De l'autre côté de l'Atlantique, le sultan Mohammed III développe une politique d'ouverture commerciale et diplomatique.", 1.10, 1.17),
- ("4a", "Le vingt décembre, mille sept cent soixante-dix-sept.", "Le 20 décembre 1777,", 1.45, 1.0),
+ # graphie phonétique : « dix-sept » était avalé et s'entendait « soixante-sept »
+    ("4a", "Le vingt décembre, mille sept cent soixante dis sète.", "Le 20 décembre 1777,", 1.45, 1.0),
  ("4b", "Il autorise les navires américains à accéder aux ports marocains.",
         "il autorise les navires américains à accéder aux ports marocains.", 0.22, 1.18),
  ("4c", "Le Maroc devient ainsi l'un des premiers États à reconnaître publiquement la jeune république.",

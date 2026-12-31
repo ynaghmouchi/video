@@ -27,6 +27,7 @@ seul l'assemblage est refait. Une voix de durée différente demande de mettre �
 
 ## Limites
 
+- La phrase « Le 20 décembre 1777 » a été refaite après le premier montage : « 1777 » pouvait s'entendre « 1767 ». Elle est montée dans `voix.wav` à la même place ; relancer `voice.py` produirait une voix et une durée légèrement différentes.
 - Voix de synthèse (Supertonic 3), contrôlée par reconnaissance vocale mais jamais écoutée par un humain.
 - Bruitages entièrement synthétisés (bruit filtré et résonances), sans enregistrement réel. Pas de musique.
 - Profondeur de champ et halo calculés en demi et quart de résolution pour tenir le temps de calcul.

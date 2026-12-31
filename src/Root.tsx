@@ -2,12 +2,14 @@ import "./index.css";
 import { Composition } from "remotion";
 import { MEyeBusDemo, TOTAL_FRAMES } from "./meyebus/Demo";
 import { MEyeBusStory, STORY_FRAMES } from "./meyebus/Story";
+import { MoroccoCompositions } from "./morocco-1777/Morocco1777";
 import { InternetMinute } from "./internet-minute/InternetMinute";
 import { DURATION, FPS } from "./internet-minute/kit";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <MoroccoCompositions />
       <Composition
         // « Une minute sur Internet » : motion design + voix off, 45,7 s.
         id="InternetMinute"

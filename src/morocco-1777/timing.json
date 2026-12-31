@@ -1,0 +1,103 @@
+{
+  "duration": 72.0667,
+  "lines": [
+    {
+      "id": "1a",
+      "scene": 1,
+      "text": "Saviez-vous qu'au moment où les États-Unis venaient de naître, un royaume africain leur tendait déjà la main ?",
+      "start": 0.12,
+      "end": 5.426
+    },
+    {
+      "id": "1b",
+      "scene": 1,
+      "text": "Ce royaume, c'était le Maroc.",
+      "start": 5.826,
+      "end": 7.319
+    },
+    {
+      "id": "2a",
+      "scene": 2,
+      "text": "En 1776, les treize colonies américaines déclarent leur indépendance.",
+      "start": 8.418,
+      "end": 13.533
+    },
+    {
+      "id": "2b",
+      "scene": 2,
+      "text": "Une nouvelle nation apparaît, mais elle doit encore trouver sa place dans le monde.",
+      "start": 13.883,
+      "end": 17.721
+    },
+    {
+      "id": "3a",
+      "scene": 3,
+      "text": "De l'autre côté de l'Atlantique, le sultan Mohammed III développe une politique d'ouverture commerciale et diplomatique.",
+      "start": 18.821,
+      "end": 25.041
+    },
+    {
+      "id": "4a",
+      "scene": 4,
+      "text": "Le 20 décembre 1777,",
+      "start": 26.491,
+      "end": 29.458
+    },
+    {
+      "id": "4b",
+      "scene": 4,
+      "text": "il autorise les navires américains à accéder aux ports marocains.",
+      "start": 29.678,
+      "end": 33.236
+    },
+    {
+      "id": "4c",
+      "scene": 4,
+      "text": "Le Maroc devient ainsi l'un des premiers États à reconnaître publiquement la jeune république.",
+      "start": 33.686,
+      "end": 38.281
+    },
+    {
+      "id": "5a",
+      "scene": 5,
+      "text": "En 1786, les deux pays concluent un traité de paix et d'amitié,",
+      "start": 39.481,
+      "end": 44.184
+    },
+    {
+      "id": "5b",
+      "scene": 5,
+      "text": "qui établit les bases de leurs relations commerciales et diplomatiques.",
+      "start": 44.364,
+      "end": 47.682
+    },
+    {
+      "id": "6a",
+      "scene": 6,
+      "text": "En 1821, une propriété de Tanger est offerte aux États-Unis.",
+      "start": 49.132,
+      "end": 53.625
+    },
+    {
+      "id": "6b",
+      "scene": 6,
+      "text": "En 1836, le traité d'amitié est renouvelé pour une durée indéterminée.",
+      "start": 54.175,
+      "end": 58.878
+    },
+    {
+      "id": "7a",
+      "scene": 7,
+      "text": "Bien avant que l'Amérique ne devienne une puissance mondiale, le Maroc avait déjà choisi de construire des liens avec elle.",
+      "start": 60.028,
+      "end": 66.359
+    },
+    {
+      "id": "7b",
+      "scene": 7,
+      "text": "Une page de notre histoire qui traverse les siècles.",
+      "start": 66.909,
+      "end": 69.459
+    }
+  ]
+}

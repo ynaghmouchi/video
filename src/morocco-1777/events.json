@@ -1,0 +1,300 @@
+{
+  "duration": 72.0667,
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 7.568
+    },
+    {
+      "scene": 2,
+      "start": 7.568,
+      "end": 17.971
+    },
+    {
+      "scene": 3,
+      "start": 17.971,
+      "end": 25.241
+    },
+    {
+      "scene": 4,
+      "start": 25.241,
+      "end": 38.531
+    },
+    {
+      "scene": 5,
+      "start": 38.531,
+      "end": 47.932
+    },
+    {
+      "scene": 6,
+      "start": 47.932,
+      "end": 59.128
+    },
+    {
+      "scene": 7,
+      "start": 59.128,
+      "end": 72.067
+    }
+  ],
+  "events": [
+    {
+      "time": 0.0,
+      "scene": 1,
+      "visual": "Le globe tourne et s'éclaire",
+      "sound": "souffle d'air"
+    },
+    {
+      "time": 0.12,
+      "scene": 1,
+      "visual": "Voix 1a : Saviez-vous qu'au moment où les États-Unis venaient de naître, un royaume africain leur tendait déjà la main ?",
+      "sound": "narration"
+    },
+    {
+      "time": 1.47,
+      "scene": 1,
+      "visual": "Lueur sur la côte américaine",
+      "sound": "—"
+    },
+    {
+      "time": 3.22,
+      "scene": 1,
+      "visual": "Lueur sur le Maroc",
+      "sound": "—"
+    },
+    {
+      "time": 3.72,
+      "scene": 1,
+      "visual": "Fil d'or entre les deux rives",
+      "sound": "souffle"
+    },
+    {
+      "time": 5.826,
+      "scene": 1,
+      "visual": "Voix 1b : Ce royaume, c'était le Maroc.",
+      "sound": "narration"
+    },
+    {
+      "time": 6.606,
+      "scene": 1,
+      "visual": "Titre MAROC — 1777",
+      "sound": "impact grave"
+    },
+    {
+      "time": 7.568,
+      "scene": 2,
+      "visual": "La carte ancienne",
+      "sound": "papier"
+    },
+    {
+      "time": 8.418,
+      "scene": 2,
+      "visual": "Voix 2a : En 1776, les treize colonies américaines déclarent leur indépendance.",
+      "sound": "narration"
+    },
+    {
+      "time": 8.668,
+      "scene": 2,
+      "visual": "1776 se dresse",
+      "sound": "bois, impact grave"
+    },
+    {
+      "time": 10.168,
+      "scene": 2,
+      "visual": "Les treize colonies se soulèvent une à une",
+      "sound": "chocs de bois feutrés"
+    },
+    {
+      "time": 13.883,
+      "scene": 2,
+      "visual": "Voix 2b : Une nouvelle nation apparaît, mais elle doit encore trouver sa place dans le monde.",
+      "sound": "narration"
+    },
+    {
+      "time": 17.021,
+      "scene": 2,
+      "visual": "Plongée dans la carte",
+      "sound": "souffle"
+    },
+    {
+      "time": 17.971,
+      "scene": 3,
+      "visual": "Port marocain, passage sous l'arche",
+      "sound": "vagues, vent maritime"
+    },
+    {
+      "time": 18.821,
+      "scene": 3,
+      "visual": "Voix 3a : De l'autre côté de l'Atlantique, le sultan Mohammed III développe une politique d'ouverture commerciale et diplomatique.",
+      "sound": "narration"
+    },
+    {
+      "time": 22.871,
+      "scene": 3,
+      "visual": "Navires à quai",
+      "sound": "bois du navire"
+    },
+    {
+      "time": 25.241,
+      "scene": 4,
+      "visual": "La carte marine devient océan",
+      "sound": "vagues, bois du navire"
+    },
+    {
+      "time": 26.491,
+      "scene": 4,
+      "visual": "Voix 4a : Le 20 décembre 1777,",
+      "sound": "narration"
+    },
+    {
+      "time": 26.591,
+      "scene": 4,
+      "visual": "20 DÉCEMBRE 1777",
+      "sound": "impact grave"
+    },
+    {
+      "time": 29.528,
+      "scene": 4,
+      "visual": "Les portes s'ouvrent",
+      "sound": "grincement de gonds, choc de bois"
+    },
+    {
+      "time": 29.678,
+      "scene": 4,
+      "visual": "Voix 4b : il autorise les navires américains à accéder aux ports marocains.",
+      "sound": "narration"
+    },
+    {
+      "time": 31.428,
+      "scene": 4,
+      "visual": "OUVERTURE DES PORTS MAROCAINS",
+      "sound": "—"
+    },
+    {
+      "time": 33.686,
+      "scene": 4,
+      "visual": "Voix 4c : Le Maroc devient ainsi l'un des premiers États à reconnaître publiquement la jeune république.",
+      "sound": "narration"
+    },
+    {
+      "time": 35.886,
+      "scene": 4,
+      "visual": "Le navire passe la porte",
+      "sound": "vagues"
+    },
+    {
+      "time": 38.531,
+      "scene": 5,
+      "visual": "Le parchemin se déroule",
+      "sound": "papier"
+    },
+    {
+      "time": 39.481,
+      "scene": 5,
+      "visual": "Voix 5a : En 1786, les deux pays concluent un traité de paix et d'amitié,",
+      "sound": "narration"
+    },
+    {
+      "time": 39.831,
+      "scene": 5,
+      "visual": "1786",
+      "sound": "impact grave"
+    },
+    {
+      "time": 40.231,
+      "scene": 5,
+      "visual": "La plume écrit",
+      "sound": "plume sur le papier"
+    },
+    {
+      "time": 42.181,
+      "scene": 5,
+      "visual": "PAIX ET AMITIÉ",
+      "sound": "—"
+    },
+    {
+      "time": 44.364,
+      "scene": 5,
+      "visual": "Voix 5b : qui établit les bases de leurs relations commerciales et diplomatiques.",
+      "sound": "narration"
+    },
+    {
+      "time": 45.714,
+      "scene": 5,
+      "visual": "Le sceau s'imprime dans la cire",
+      "sound": "choc mat, cire écrasée"
+    },
+    {
+      "time": 46.464,
+      "scene": 5,
+      "visual": "Le sceau se retire",
+      "sound": "décollement de la cire"
+    },
+    {
+      "time": 47.932,
+      "scene": 6,
+      "visual": "Traversée des arches, 1777 puis 1786",
+      "sound": "air léger"
+    },
+    {
+      "time": 49.132,
+      "scene": 6,
+      "visual": "Voix 6a : En 1821, une propriété de Tanger est offerte aux États-Unis.",
+      "sound": "narration"
+    },
+    {
+      "time": 49.582,
+      "scene": 6,
+      "visual": "1821 — maison de Tanger",
+      "sound": "impact grave"
+    },
+    {
+      "time": 54.175,
+      "scene": 6,
+      "visual": "Voix 6b : En 1836, le traité d'amitié est renouvelé pour une durée indéterminée.",
+      "sound": "narration"
+    },
+    {
+      "time": 54.625,
+      "scene": 6,
+      "visual": "1836",
+      "sound": "impact grave"
+    },
+    {
+      "time": 55.375,
+      "scene": 6,
+      "visual": "Le traité renouvelé se déroule",
+      "sound": "papier, plume"
+    },
+    {
+      "time": 59.128,
+      "scene": 7,
+      "visual": "Retour au globe, départ du Maroc",
+      "sound": "souffle"
+    },
+    {
+      "time": 60.028,
+      "scene": 7,
+      "visual": "Voix 7a : Bien avant que l'Amérique ne devienne une puissance mondiale, le Maroc avait déjà choisi de construire des liens avec elle.",
+      "sound": "narration"
+    },
+    {
+      "time": 61.028,
+      "scene": 7,
+      "visual": "Le fil d'or traverse l'Atlantique",
+      "sound": "souffle"
+    },
+    {
+      "time": 66.909,
+      "scene": 7,
+      "visual": "Voix 7b : Une page de notre histoire qui traverse les siècles.",
+      "sound": "narration"
+    },
+    {
+      "time": 67.259,
+      "scene": 7,
+      "visual": "UNE AMITIÉ QUI TRAVERSE LES SIÈCLES",
+      "sound": "impact grave"
+    }
+  ]
+}
